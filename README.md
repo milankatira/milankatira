@@ -42,10 +42,10 @@ MongoDB • PostgreSQL • GraphQL
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="assets/overview.svg" width="49%" alt="GitHub contributions in the last 12 months: total, public commits, private, active days and public repos" />
-  <img src="assets/languages.svg" width="49%" alt="Languages by code size across public repos" />
-  <br />
-  <img src="assets/contributions.svg" width="98.5%" alt="Daily contributions over the last 12 months, with best day and streaks" />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=milankatira&theme=2077" height="150" />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=milankatira&theme=2077" height="150" />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=milankatira&theme=2077" height="150" />
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=milankatira&theme=2077" height="150" />
 </p>
 
 ---
